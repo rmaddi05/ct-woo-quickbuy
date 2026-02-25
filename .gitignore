@@ -1,0 +1,22 @@
+# WordPress
+*.log
+.maintenance
+wp-content/uploads/
+
+# Development
+node_modules/
+.DS_Store
+.env
+.env.local
+*.sublime-*
+.vscode/
+.idea/
+
+# Build
+dist/
+build/
+*.map
+
+# PHP
+vendor/
+composer.lock
